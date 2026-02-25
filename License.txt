@@ -1,0 +1,104 @@
+Game Name: Unreal Engine Blueprints 
+Course: CSYE7270 – Building Virtual Environments
+Name: Yeshwanth Balaji
+NUID: 002378751
+
+--------------------------------------------------
+LICENSE INFORMATION
+--------------------------------------------------
+
+This project is licensed under the MIT License.
+
+The MIT License permits others to use, copy, modify, and distribute this software 
+for academic and learning purposes, provided that proper credit is given to the 
+original author.
+
+All original Blueprint logic, animation setup, interaction systems, and gameplay 
+flow implementations created for this assignment belong to the student listed above.
+
+--------------------------------------------------
+ORIGINAL WORK IMPLEMENTED
+--------------------------------------------------
+
+The following systems and mechanics were implemented independently:
+
+• Light Toggle Blueprint using overlap events (enter/exit room logic)
+• Door interaction system with on-screen prompt (Press E to Open/Close)
+• Input gating to prevent interaction spam
+• Enemy destruction logic with on-screen “Enemy Destroyed” message
+• Fade-in and fade-out UI transition effects
+• Animation Blueprint setup including:
+    - Idle
+    - Walk
+    - Run
+    - Jump
+    - Punch
+• Animation state transitions and blendspace configuration
+• Integration of interaction system with animation system
+• Blueprint flow corrections and logic refinements beyond tutorial implementations
+• Gameplay polish improvements and structured Blueprint organization
+
+The attack (punch) implementation and several logic flow corrections were designed 
+independently to ensure proper gameplay sequencing and smooth interaction behavior.
+
+--------------------------------------------------
+REFERENCED / LEARNING RESOURCES
+--------------------------------------------------
+
+The following tutorials and resources were used strictly for learning and conceptual 
+understanding. No code was blindly copied without modification or understanding.
+
+Blueprint Fundamentals:
+https://www.youtube.com/watch?v=EFXMW_UEDco
+
+Light Toggle Reference:
+https://www.youtube.com/watch?v=pkwbA1JN8rs
+
+Door Open/Close Blueprint Reference:
+https://www.youtube.com/watch?v=Eakt2hBd3YY
+
+On-Screen Prompt Reference:
+https://www.youtube.com/watch?v=BpS1D6J09KE
+
+Animation Blueprint & Blendspace References:
+https://www.youtube.com/watch?v=A6L_8vAx-M0
+https://youtu.be/A6L_8vAx-M0?si=i98dCSxF7L24pa71
+
+Character & Animations:
+• Mixamo (used to generate character and animation assets)
+
+--------------------------------------------------
+AI TOOLS DISCLOSURE
+--------------------------------------------------
+
+The following AI tools were used during development:
+
+• Claude – Assisted with gameplay mechanics refinement and implementation clarity.
+• Gemini – Assisted with debugging and error handling (partial support).
+• ChatGPT – Used for documentation writing, debugging assistance, and refinement of logic explanations.
+
+All AI-assisted suggestions were reviewed, modified, and implemented manually.
+
+--------------------------------------------------
+VIDEO & PROJECT LINKS
+--------------------------------------------------
+
+GitHub Repository:
+https://github.com/YeshwanthBalaji0412/Unreal-Engine-Blueprints.git
+
+Gameplay Demonstration Video:
+https://youtu.be/hzwz2jo03sU?si=yqgNrwaUsBnW266D
+
+Music used in the gameplay video:
+• CapCut default background music.
+
+--------------------------------------------------
+DECLARATION
+--------------------------------------------------
+
+I confirm that this submission represents my original academic work.
+All external tutorials, AI tools, and resources used during development 
+have been properly acknowledged above.
+
+This project was developed for educational purposes under the 
+requirements of CSYE7270 – Building Virtual Environments.
